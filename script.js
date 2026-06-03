@@ -11,7 +11,7 @@ document.getElementById("decrease").onclick = function () {
     counter--;
     display.textContent = counter;
   } else {
-    alert("Counter cannot go below zero!");
+    alert("Counter Can't Go Below Zero!");
   }
 };
 
